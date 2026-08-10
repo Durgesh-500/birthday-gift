@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A Little Birthday Surprise 🎁</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="hearts"></div>
+
+<section class="screen active" id="lock">
+  <div class="eyebrow">A LITTLE SURPRISE FOR</div>
+  <h1 id="name1">Her Name</h1>
+  <p>Someone made you a tiny digital gift. 🎁</p>
+  <div class="gift-wrap">
+    <div class="box" onclick="openGift()"><div class="lid"></div><div class="ribbon-v"></div><div class="ribbon-h"></div><span>🎁</span></div>
+  </div>
+  <p class="tap">Tap the gift to begin</p>
+</section>
+
+<section class="screen" id="pin">
+  <div class="eyebrow">SECRET UNLOCK</div>
+  <h2>One little code...</h2>
+  <p>Enter the 4-digit PIN chosen for you.</p>
+  <div class="pin"><input maxlength="1" inputmode="numeric"><input maxlength="1" inputmode="numeric"><input maxlength="1" inputmode="numeric"><input maxlength="1" inputmode="numeric"></div>
+  <button onclick="unlock()">Unlock my surprise ✨</button>
+  <small id="pinmsg"></small>
+</section>
+
+<section class="screen" id="welcome">
+  <div class="eyebrow">IT'S YOUR DAY</div>
+  <h1>Happy Birthday,<br><span id="name2">Her Name</span>! 🎂</h1>
+  <p>Ready? There are a few little surprises waiting for you.</p>
+  <button onclick="go('memories')">Let's go →</button>
+</section>
+
+<section class="screen" id="memories">
+  <div class="eyebrow">MEMORIES</div>
+  <h2>Little moments, big smiles.</h2>
+  <div class="photos">
+    <figure><img src="photo1.jpg"><figcaption>One beautiful memory</figcaption></figure>
+    <figure><img src="photo2.jpg"><figcaption>A moment worth keeping</figcaption></figure>
+    <figure><img src="photo3.jpg"><figcaption>And another one ❤️</figcaption></figure>
+  </div>
+  <p class="tip">Put your own images in this folder as photo1.jpg, photo2.jpg and photo3.jpg.</p>
+  <button onclick="go('game')">Next surprise →</button>
+</section>
+
+<section class="screen" id="game">
+  <div class="eyebrow">TINY GAME</div>
+  <h2>Catch 5 hearts 💕</h2>
+  <p>Tap the hearts before they disappear.</p>
+  <div id="gamebox"></div>
+  <div class="score">Score: <b id="score">0</b>/5</div>
+  <button id="nextgame" class="hide" onclick="go('cake')">You did it! →</button>
+</section>
+
+<section class="screen" id="cake">
+  <div class="eyebrow">MAKE A WISH</div>
+  <h2>A cake, just for you 🎂</h2>
+  <div class="cake" onclick="blow()">🎂</div>
+  <p id="cakeText">Tap the cake and make a wish.</p>
+  <button id="cakeNext" class="hide" onclick="go('letter')">I made my wish →</button>
+</section>
+
+<section class="screen" id="letter">
+  <div class="eyebrow">A LETTER</div>
+  <h2>For you, with love.</h2>
+  <div class="letter"><p id="typed"></p><span class="cursor">|</span></div>
+  <button onclick="go('final')">One last thing →</button>
+</section>
+
+<section class="screen" id="final">
+  <div class="eyebrow">THE END... OR MAYBE NOT</div>
+  <div class="finalheart">❤️</div>
+  <h1>May this be your happiest year yet.</h1>
+  <p>Keep smiling, keep dreaming, and keep being wonderfully you.</p>
+  <p class="from">— From someone who cares about you very much ✨</p>
+  <button onclick="celebrate()">Celebrate! 🎉</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
