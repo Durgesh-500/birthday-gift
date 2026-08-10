@@ -1,6 +1,6 @@
 // PERSONALIZE THESE:
-const HER_NAME = "Her Name";
-const PIN = "2008"; // Change to any 4 digits.
+const HER_NAME = "Cutiepiee";
+const PIN = "1234"; // Change to any 4 digits.
 
 document.querySelectorAll("#name1,#name2").forEach(x=>x.textContent=HER_NAME);
 
@@ -40,7 +40,7 @@ function blow(){
  document.getElementById("cakeText").textContent="Wish made! The candles are officially blown out. ✨";
  document.getElementById("cakeNext").classList.remove("hide");burst(35);
 }
-const letter=`Happy Birthday, ${HER_NAME}! ❤️
+const letter=`Happy Birthday, ${Ritu}! ❤️
 
 I hope today reminds you just how special you are. I’m grateful for every little memory, every laugh, and every conversation that made ordinary days feel a little brighter.
 
